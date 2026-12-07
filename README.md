@@ -1,1 +1,1 @@
-# prajinashakya.com
+# prajinashakya.com.np
